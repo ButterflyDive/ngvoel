@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "BotCrew",
+    "description": "Runs local WorkBuddy and QwenWork from one DSH group chat, with a member panel, per-member permissions, artifacts and a live work panel."
+  }
+}
+
